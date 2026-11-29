@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- big-release managed -->
 
+## [1.7.0] - 2026-11-29
+
+### Features
+
+- **deploy:** add production multi-stage Dockerfile ([3c36526](https://github.com/danielvm-git/big-dock-locker-site/commit/3c36526e0791ef13eb7919ae53a3a58f0523303a))
+
 ## [1.6.6] - 2026-11-27
 
 ### Bug Fixes
