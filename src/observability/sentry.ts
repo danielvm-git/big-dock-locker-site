@@ -29,7 +29,8 @@ interface SentrySdk {
 }
 
 const DSN =
-  'https://6c4c063396e924e672faa745554e17c1@o4511429219450880.ingest.us.sentry.io/4511429223251968'
+  import.meta.env.VITE_SENTRY_DSN ||
+  'https://9446d42af3f0422a8764476d1f6478f4@errors.danielvm.net/1'
 
 let sdk: SentrySdk | null = null
 let queued: Array<(sdk: SentrySdk) => void> = []
