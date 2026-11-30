@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- big-release managed -->
 
+## [1.8.1] - 2026-11-30
+
+### Changed
+
+- **observability:** disable tracing and replay for Bugsink ([d93d831](https://github.com/danielvm-git/big-dock-locker-site/commit/d93d831fb2f470c20efbbfd6cf9f6e1da52e5402))
+
 ## [1.8.0] - 2026-11-30
 
 ### Features
