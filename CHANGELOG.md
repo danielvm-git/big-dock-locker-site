@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- big-release managed -->
 
+## [1.8.0] - 2026-11-30
+
+### Features
+
+- **observability:** point Sentry SDK to self-hosted Bugsink DSN ([e4bd12a](https://github.com/danielvm-git/big-dock-locker-site/commit/e4bd12a110e5d98b181cfe773a74a4d00133fc55))
+
 ## [1.7.0] - 2026-11-29
 
 ### Features
