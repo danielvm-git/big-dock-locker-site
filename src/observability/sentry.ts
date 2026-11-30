@@ -73,13 +73,8 @@ export async function initSentry(app: App): Promise<void> {
       dsn: DSN,
       release: `big-dock-locker-site@${__APP_VERSION__}`,
       environment: import.meta.env.MODE,
-      integrations: [Sentry.browserTracingIntegration(), Sentry.replayIntegration()],
-      tracesSampleRate: 1.0,
-      tracePropagationTargets: ['localhost', /^https:\/\/bigdocklocker\.netlify\.app/],
-      replaysSessionSampleRate: 0.1,
-      replaysOnErrorSampleRate: 1.0,
+      tracesSampleRate: 0,
       sendDefaultPii: false,
-      enableLogs: true,
     })
   } catch {
     return

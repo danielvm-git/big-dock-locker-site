@@ -51,7 +51,7 @@ describe('the Sentry facade keeps the SDK off the critical path', () => {
     expect(options.app).toBe(app)
     expect(options.dsn).toMatch(/^https:\/\//)
     expect(options.release).toBe('big-dock-locker-site@0.0.0')
-    expect(options.tracesSampleRate).toBe(1.0)
+    expect(options.tracesSampleRate).toBe(0)
     expect(options.sendDefaultPii).toBe(false)
   })
 
