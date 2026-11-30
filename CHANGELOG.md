@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- big-release managed -->
 
+## [1.9.0] - 2026-11-30
+
+### Features
+
+- **analytics:** add Umami cookie-free tracking script ([#25](https://github.com/danielvm-git/big-dock-locker-site/issues/25)) ([295c6f6](https://github.com/danielvm-git/big-dock-locker-site/commit/295c6f6725327435645a81b6075b53f5d71ffb7d))
+
 ## [1.8.1] - 2026-11-30
 
 ### Changed
